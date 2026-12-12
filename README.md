@@ -20,6 +20,7 @@ Custom [Morphe](https://morphe.software/) patches for various Android apps.
 | --- | --- | --- |
 | **Force enable ANC controls** | Bypasses faulty in-ear/TWS checks blocking ANC controls (e.g. Aurvana Ace 3) and always sends ANC mode commands on slider release. | Yes |
 | **Allow single-earbud controls** | Removes "Both Earbuds Required" restrictions on Equalizer, Super X-Fi, and Mimi so controls work with one earbud or out-of-sync TWS state. | Yes |
+| **Bypass Sound Personalization sign-in** | Allows using Mimi Sound Personalization without signing in to a Creative account by using the built-in anonymous Mimi profile. | Yes |
 | **Disable sign-in prompt** | Prevents the Creative app from automatically launching the sign-in screen on startup while keeping manual sign-in available. | Yes |
 | **Disable update dialogs** | Disables recurring app update and firmware update popup prompts while keeping manual firmware checks working. | Yes |
 | **Disable telemetry and analytics** | Disables Creative event tracking, screen view logging, and background analytics network uploads. | Yes |
