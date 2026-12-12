@@ -1,4 +1,4 @@
-rootProject.name = "creative-morphe-patches"
+rootProject.name = "morphe-patches"
 
 pluginManagement {
     repositories {

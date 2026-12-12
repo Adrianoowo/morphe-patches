@@ -1,4 +1,4 @@
-package app.creative.patches.creative.shared
+package app.adrianoowo.patches.creative.shared
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.fieldAccess

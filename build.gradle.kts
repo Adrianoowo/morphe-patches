@@ -1,1 +1,1 @@
-// Root build configuration for creative-morphe-patches
+// Root build configuration for morphe-patches

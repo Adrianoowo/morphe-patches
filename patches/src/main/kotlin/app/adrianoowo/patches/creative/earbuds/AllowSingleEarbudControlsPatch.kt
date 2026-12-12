@@ -1,7 +1,7 @@
-package app.creative.patches.creative.earbuds
+package app.adrianoowo.patches.creative.earbuds
 
-import app.creative.patches.creative.shared.Constants.COMPATIBILITY_CREATIVE
-import app.creative.patches.creative.shared.DashboardModuleClickFingerprint
+import app.adrianoowo.patches.creative.shared.Constants.COMPATIBILITY_CREATIVE
+import app.adrianoowo.patches.creative.shared.DashboardModuleClickFingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.addInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction

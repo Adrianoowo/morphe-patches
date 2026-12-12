@@ -1,4 +1,4 @@
-package app.creative.patches.creative.analytics
+package app.adrianoowo.patches.creative.analytics
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.fieldAccess

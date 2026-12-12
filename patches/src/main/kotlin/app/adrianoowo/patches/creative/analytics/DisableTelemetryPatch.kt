@@ -1,6 +1,6 @@
-package app.creative.patches.creative.analytics
+package app.adrianoowo.patches.creative.analytics
 
-import app.creative.patches.creative.shared.Constants.COMPATIBILITY_CREATIVE
+import app.adrianoowo.patches.creative.shared.Constants.COMPATIBILITY_CREATIVE
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.addInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions

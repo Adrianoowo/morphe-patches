@@ -1,6 +1,6 @@
-package app.creative.patches.creative.updates
+package app.adrianoowo.patches.creative.updates
 
-import app.creative.patches.creative.shared.Constants.COMPATIBILITY_CREATIVE
+import app.adrianoowo.patches.creative.shared.Constants.COMPATIBILITY_CREATIVE
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.patch
 

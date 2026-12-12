@@ -1,4 +1,4 @@
-package app.creative.patches.creative.signin
+package app.adrianoowo.patches.creative.signin
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.methodCall

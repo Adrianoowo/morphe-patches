@@ -1,4 +1,4 @@
-package app.creative.patches.creative.updates
+package app.adrianoowo.patches.creative.updates
 
 import app.morphe.patcher.Fingerprint
 

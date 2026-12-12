@@ -1,4 +1,4 @@
-package app.creative.patches.creative.earbuds
+package app.adrianoowo.patches.creative.earbuds
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.InstructionLocation.MatchAfterImmediately

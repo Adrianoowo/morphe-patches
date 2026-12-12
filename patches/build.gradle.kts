@@ -9,16 +9,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.creative.patches"
+group = "app.adrianoowo.patches"
 
 patches {
     about {
-        name = "Creative App Patches"
-        description = "Patches for the Creative Android app"
-        source = "https://github.com/Adrianoowo/creative-morphe-patches"
+        name = "Adrianoowo Patches"
+        description = "Morphe patches for various Android apps"
+        source = "https://github.com/Adrianoowo/morphe-patches"
         author = "Adrianoowo"
-        contact = "https://github.com/Adrianoowo/creative-morphe-patches/issues"
-        website = "https://github.com/Adrianoowo/creative-morphe-patches"
+        contact = "https://github.com/Adrianoowo/morphe-patches/issues"
+        website = "https://github.com/Adrianoowo/morphe-patches"
         license = "GPLv3"
     }
 }

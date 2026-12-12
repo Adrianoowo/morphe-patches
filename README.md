@@ -1,18 +1,20 @@
-# Creative App Patches
+# Adrianoowo's Morphe Patches
 
-[Morphe](https://morphe.software/) patches for the **Creative** Android app (`com.creative.apps.creative`).
-
-- **Tested target version:** `2.11.08` (`versionCode: 21108`, `minSdk: 29`)
+Custom [Morphe](https://morphe.software/) patches for various Android apps.
 
 ## Add to Morphe
 
-- **One-click add:** https://morphe.software/add-source?github=Adrianoowo/creative-morphe-patches
+- **One-click add:** https://morphe.software/add-source?github=Adrianoowo/morphe-patches
 - **Manual repository URL (Morphe Manager / Morphe Desktop):**
   ```
-  https://github.com/Adrianoowo/creative-morphe-patches
+  https://github.com/Adrianoowo/morphe-patches
   ```
 
 ## Included Patches
+
+### Creative (`com.creative.apps.creative`)
+
+- **Tested version:** `2.11.08` (`versionCode: 21108`, `minSdk: 29`)
 
 | Patch | Description | Default |
 | --- | --- | --- |
@@ -22,6 +24,10 @@
 | **Disable update dialogs** | Disables recurring app update and firmware update popup prompts while keeping manual firmware checks working. | Yes |
 | **Disable telemetry and analytics** | Disables Creative event tracking, screen view logging, and background analytics network uploads. | Yes |
 | **Enable app data backup** | Enables Android app data backup in `AndroidManifest.xml` so custom EQ presets and settings can be backed up. | Yes |
+
+## Adding Patches for More Apps
+
+Each target app lives under its own package in `patches/src/main/kotlin/app/adrianoowo/patches/<app>/` (with universal patches under `all/`), sharing common `Constants.kt` / `Fingerprints.kt` definitions per app.
 
 ## Building from Source
 
